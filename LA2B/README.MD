@@ -2,7 +2,7 @@
 
 - Nama:NUR DAMIA FATEHAH BINTI MOHD AZDHAR
 - No. pendaftaran:10DIT26F1124
-- Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Balik Pulau)
+- Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Seberang Perai)
 
 ## Halaman
 
